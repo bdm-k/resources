@@ -113,13 +113,13 @@ body {
 
 // You can align images left, right, or center.
 // For example, to center an image, add "#center" to the end of the image path.
-div[src$="#left"] {
+div.cm-line:has(> div.image-embed[src$="#left"]) {
   text-align: left;
 }
-div[src$="#center"] {
+div.cm-line:has(> div.image-embed[src$="#center"]) {
   text-align: center;
 }
-div[src$="#right"] {
+div.cm-line:has(> div.image-embed[src$="#right"]) {
   text-align: right;
 }
 p:has(> span[src$="#left"]) {
@@ -131,19 +131,16 @@ p:has(> span[src$="#center"]) {
 p:has(> span[src$="#right"]) {
   text-align: right;
 }
-.markdown-source-view.mod-cm6 .cm-content > div.image-embed {
-  display: block;
-  width: auto;
-  > div.image-wrapper {
-    display: block;
-  }
-}
 
 // The image's alt text will be displayed its caption.
-.image-embed[alt]:after {
-  content: attr(alt);
-  display: block;
-  font-size: 0.84em;
+.image-embed[alt] {
+  flex-direction: column;
+
+  &::after {
+    content: attr(alt);
+    display: block;
+    font-size: 0.84em;
+  }
 }
 
 
