@@ -28,6 +28,7 @@ in
     autossh
     gh
     imagemagick
+    dart-sass
 
     pre-commit
 
