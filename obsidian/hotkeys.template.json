@@ -35,6 +35,12 @@
   "editor:open-search-replace": [
     { "modifiers": [ "Meta" ], "key": "H" }
   ],
+  "editor:toggle-bold": [
+    { "modifiers": [ "Meta" ], "key": "B" }
+  ],
+  "editor:toggle-italics": [
+    { "modifiers": [ "Meta" ], "key": "I" }
+  ],
   "workspace:close": [
     { "modifiers": [ "Meta" ], "key": "W" }
   ],
